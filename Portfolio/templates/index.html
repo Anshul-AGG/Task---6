@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Anshul's Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Welcome to My Portfolio</h1>
+      <p>Hi, I'm Anshul — a Python enthusiast and creative coder.</p>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I love building interactive Python apps, exploring data science, and
+        crafting visually engaging projects.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Python (Flask, pandas, GUI)</li>
+        <li>HTML/CSS</li>
+        <li>Creative coding & animation</li>
+        <li>Data visualization</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li>
+          <a href="https://github.com/Anshul-AGG/Space-Game"
+            >Space Game</a
+          >
+        </li>
+        <li>
+          <a href="https://github.com/Anshul-AGG/Python/blob/main/Practice/rockpaperscissor.py"
+            >Rock-Paper-Scissors GUI</a
+          >
+        </li>
+        <li>
+          <a href="https://github.com/Anshul-AGG/Python/blob/main/Practice/Password%20Generator.py"
+            >Password Generator</a
+          >
+        </li>
+      </ul>
+    </section>
+
+    <!-- <section id="resume">
+      <h2>Resume</h2>
+      <a href="{{ url_for('static', filename='Anshul_Resume.pdf') }}" download
+        >Download My Resume</a
+      >
+    </section> -->
+
+    <footer>
+      <p>© 2025 Anshul | <a href="/contact">Contact Me</a></p>
+    </footer>
+  </body>
+</html>
